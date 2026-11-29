@@ -5,12 +5,36 @@
     <link>https://ananyasai.github.io/portfolio/certifications/</link>
       <atom:link href="https://ananyasai.github.io/portfolio/certifications/index.xml" rel="self" type="application/rss+xml" />
     <description>Relevant Certifications</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 15 Jun 2023 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Fri, 21 Aug 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://ananyasai.github.io/portfolio/media/icon_hu_982c5d63a71b2961.png</url>
       <title>Relevant Certifications</title>
       <link>https://ananyasai.github.io/portfolio/certifications/</link>
     </image>
+    
+    <item>
+      <title>IBM Global Quantum Summer School – Quantum Excellence Badge</title>
+      <link>https://ananyasai.github.io/portfolio/certifications/ibm-global-quantum-summer-school/</link>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
+      <guid>https://ananyasai.github.io/portfolio/certifications/ibm-global-quantum-summer-school/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>MIT Beaver Works Summer Institute – Quantum Software Certificate</title>
+      <link>https://ananyasai.github.io/portfolio/certifications/mit-bwsi-quantum-software/</link>
+      <pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://ananyasai.github.io/portfolio/certifications/mit-bwsi-quantum-software/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>CompTIA Security&#43;</title>
+      <link>https://ananyasai.github.io/portfolio/certifications/comptia-security-plus/</link>
+      <pubDate>Sat, 01 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://ananyasai.github.io/portfolio/certifications/comptia-security-plus/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>CompTIA Secure Infrastructure Expert – CSIE Stackable Certification</title>
