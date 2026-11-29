@@ -30,17 +30,16 @@ sections:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
 
-      # ⬇️ NEW: Experience block goes right here, directly after the biography block
   - block: markdown
     content:
       title: 'Experience'
       subtitle: ''
       text: |-
-        **AI Safety Research Fellow**, Supervised Program for Alignment Research (SPAR) | Sept 2026 – Present
+        **Research Assistant**, Stanford University, Bøttcher Group (Applied Physics) | Oct 2025 – Present
 
         **Cybersecurity Management System Security Engineering Intern**, Rivian and Volkswagen Group Technologies | June 2026 – Sept 2026
 
-        **Research Assistant**, Stanford University, Bøttcher Group (Applied Physics) | Oct 2025 – Present
+        **AI Safety Research Fellow**, Supervised Program for Alignment Research (SPAR) | Sept 2026 – Present
 
         **Research Assistant**, Georgia Tech Cyber Forensics & Innovation Laboratory | Aug 2023 – Aug 2025
 
