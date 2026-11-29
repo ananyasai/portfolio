@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AP Credit | Ananya Tadepalli – Professional Portfolio</title>
+    <link>https://ananyasai.github.io/portfolio/tags/ap-credit/</link>
+      <atom:link href="https://ananyasai.github.io/portfolio/tags/ap-credit/index.xml" rel="self" type="application/rss+xml" />
+    <description>AP Credit</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 22 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://ananyasai.github.io/portfolio/media/icon_hu_982c5d63a71b2961.png</url>
+      <title>AP Credit</title>
+      <link>https://ananyasai.github.io/portfolio/tags/ap-credit/</link>
+    </image>
+    
+    <item>
+      <title>AP Calculus BC</title>
+      <link>https://ananyasai.github.io/portfolio/courses/transfer/ap-calculus-bc-ap-calculus-bc/</link>
+      <pubDate>Mon, 22 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://ananyasai.github.io/portfolio/courses/transfer/ap-calculus-bc-ap-calculus-bc/</guid>
+      <description>&lt;p&gt;Advanced Placement exam credit applied toward the Stanford undergraduate program (posted Autumn 2025-26).&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>AP Computer Science A</title>
+      <link>https://ananyasai.github.io/portfolio/courses/transfer/ap-cs-a-ap-computer-science-a/</link>
+      <pubDate>Mon, 22 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://ananyasai.github.io/portfolio/courses/transfer/ap-cs-a-ap-computer-science-a/</guid>
+      <description>&lt;p&gt;Advanced Placement exam credit applied toward the Stanford undergraduate program (posted Autumn 2025-26).&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>AP Physics C: Mechanics</title>
+      <link>https://ananyasai.github.io/portfolio/courses/transfer/ap-physics-c-ap-physics-c-mechanics/</link>
+      <pubDate>Mon, 22 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://ananyasai.github.io/portfolio/courses/transfer/ap-physics-c-ap-physics-c-mechanics/</guid>
+      <description>&lt;p&gt;Advanced Placement exam credit applied toward the Stanford undergraduate program (posted Autumn 2025-26).&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
