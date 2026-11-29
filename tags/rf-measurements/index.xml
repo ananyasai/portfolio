@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RF Measurements | Ananya Tadepalli – Professional Portfolio</title>
+    <link>https://ananyasai.github.io/portfolio/tags/rf-measurements/</link>
+      <atom:link href="https://ananyasai.github.io/portfolio/tags/rf-measurements/index.xml" rel="self" type="application/rss+xml" />
+    <description>RF Measurements</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://ananyasai.github.io/portfolio/media/icon_hu_982c5d63a71b2961.png</url>
+      <title>RF Measurements</title>
+      <link>https://ananyasai.github.io/portfolio/tags/rf-measurements/</link>
+    </image>
+    
+    <item>
+      <title>RF SQUID Characterization</title>
+      <link>https://ananyasai.github.io/portfolio/projects/squid-characterization/</link>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://ananyasai.github.io/portfolio/projects/squid-characterization/</guid>
+      <description>&lt;p&gt;Characterizing RF superconducting quantum interference devices (SQUIDs) in the Bøttcher Group at Stanford through flux-, temperature-, and microwave-power-dependent measurements, to study superconducting resonance, nonlinear response, and magnetic-flux sensitivity.
+Built and operate automated RF/cryogenic measurement setups that integrate VNA measurements, DC flux biasing, temperature control, and Python-based data acquisition and plotting.
+Designed custom low-noise PCBs to interface with RF scanning SQUIDs, enabling sensitive magnetometry and measurements.&lt;/p&gt;
+&lt;p&gt;To be presented at the APS conference, 2027.&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
