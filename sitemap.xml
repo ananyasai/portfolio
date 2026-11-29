@@ -4,12 +4,6 @@
   
   
   <url>
-    <loc>https://ananyasai.github.io/portfolio/courses/current/disentangling-the-world-of-quantum-computing/</loc><lastmod>2025-09-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>https://ananyasai.github.io/portfolio/courses/current/programming-abstractions/</loc><lastmod>2025-09-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>https://ananyasai.github.io/portfolio/courses/current/introduction-to-perception/</loc><lastmod>2025-09-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
     <loc>https://ananyasai.github.io/portfolio/certifications/ibm-global-quantum-summer-school/</loc><lastmod>2026-08-21T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>https://ananyasai.github.io/portfolio/tags/ibm-quantum/</loc><lastmod>2026-08-21T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
@@ -21,14 +15,6 @@
     <loc>https://ananyasai.github.io/portfolio/certifications/</loc><lastmod>2026-08-21T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>https://ananyasai.github.io/portfolio/tags/</loc><lastmod>2026-08-21T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>https://ananyasai.github.io/portfolio/tags/course/</loc><lastmod>2025-09-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>https://ananyasai.github.io/portfolio/courses/</loc><lastmod>2025-09-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>https://ananyasai.github.io/portfolio/courses/current/</loc><lastmod>2025-09-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>https://ananyasai.github.io/portfolio/tags/current/</loc><lastmod>2025-09-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>https://ananyasai.github.io/portfolio/tags/cybersecurity/</loc><lastmod>2025-08-14T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
@@ -146,4 +132,6 @@
   <url>
     <loc>https://ananyasai.github.io/portfolio/certifications/ibm-quantum-challenge-fall-2022-achievement-advanced/</loc><lastmod>2022-11-18T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
-    <loc>https://ananyasai.github.io/portfolio/</loc><lastmod>2022-10-24T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url></urlset>
+    <loc>https://ananyasai.github.io/portfolio/</loc><lastmod>2022-10-24T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>https://ananyasai.github.io/portfolio/courses/</loc><changefreq>weekly</changefreq></url></urlset>
