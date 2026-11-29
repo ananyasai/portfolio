@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: uploads/Tadepalli_Ananya_Resume.pdf
+        url: uploads/Ananya_Tadepalli_Resume.pdf
       headings:
         about: ''
         education: ''
@@ -34,11 +34,7 @@ sections:
       title: 'My Research Interests'
       subtitle: ''
       text: |-
-        My current research interests include, Enhancing Endpoint Security through Quantum-Assisted Machine Learning, as well as cyber forensics on ransomware activity
-
-        I apply a range of qualitative and quantitative methods to bring tomorrow's technology to solve today's challenges.
-
-        Please reach out to collaborate 😃
+        Please reach out at ananyat [at] stanford.edu to collaborate!
     design:
       columns: '1'
   - block: collection
