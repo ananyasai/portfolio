@@ -34,8 +34,9 @@ sections:
       title: 'My Research Interests'
       subtitle: ''
       text: |-
-    I'm currently focused on quantum computing, characterizing superconducting quantum devices at Stanford with cryogenic RF measurements and custom low-noise electronics. I'm also working in AI safety and cybersecurity, researching how to defend large language models against malicious fine-tuning and tampering.
-    Please reach out at ananyat [at] stanford.edu to collaborate!
+        I'm currently focused on quantum computing, characterizing superconducting quantum devices at Stanford with cryogenic RF measurements and custom low-noise electronics. I'm also working in AI safety and cybersecurity, researching how to defend large language models against malicious fine-tuning and tampering.
+
+        Please reach out at ananyat [at] stanford.edu to collaborate!
     design:
       columns: '1'
   - block: collection
