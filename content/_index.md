@@ -30,13 +30,24 @@ sections:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
 
-  - block: resume-experience
+  - block: markdown
     content:
-      username: admin
       title: 'Experience'
+      subtitle: ''
+      text: |-
+        **Research Assistant**, Stanford University, Bøttcher Group (Applied Physics) | Oct 2025 – Present
+
+        **Cybersecurity Management System Security Engineering Intern**, Rivian and Volkswagen Group Technologies | June 2026 – Sept 2026
+
+        **AI Safety Research Fellow**, Supervised Program for Alignment Research (SPAR) | Sept 2026 – Present
+
+        **Research Assistant**, Georgia Tech Cyber Forensics & Innovation Laboratory | Aug 2023 – Aug 2025
+
+        **AI Software Engineering Intern**, Leverage Global Consulting | May 2023 – Aug 2024
+
+        [See full experience →](experience/)
     design:
-      date_format: 'January 2006'
-      is_education_first: false
+      columns: '1'
   - block: markdown
     content:
       title: 'My Research Interests'
